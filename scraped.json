@@ -1,38 +1,6 @@
 {
-  "updated": "2026-12-08T00:59:33.609Z",
+  "updated": "2026-12-15T09:11:01.817Z",
   "deals": [
-    {
-      "id": "lib-2026-12-14--canceled-tai-chi",
-      "type": "event",
-      "name": "*CANCELED* Tai Chi",
-      "deal": "Free kids program at the library",
-      "day": 1,
-      "date": "2026-12-14",
-      "start": "15:30",
-      "end": "16:30",
-      "loc": "Franklin Square Public Library, 19 Lincoln Rd",
-      "note": "Discover the gentle power of Tai Chi. It can  boost your immune system, ease aches and pains, lower blood pressure, and enhance your strength and flex Free to attend; some programs ask you to register.",
-      "url": "https://franklinsquarepl.libcal.com/event/17455148",
-      "conf": true,
-      "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
-    },
-    {
-      "id": "lib-2026-12-14-the-swap-gr-k-3-season-s-rea",
-      "type": "event",
-      "name": "The Swap Gr. K-3: Season's Readings",
-      "deal": "Free kids program at the library",
-      "day": 1,
-      "date": "2026-12-14",
-      "start": "20:45",
-      "end": "21:30",
-      "loc": "Franklin Square Public Library, 19 Lincoln Rd",
-      "note": "Grades K-3 Free to attend; some programs ask you to register.",
-      "url": "https://franklinsquarepl.libcal.com/event/17633993",
-      "conf": true,
-      "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
-    },
     {
       "id": "lib-2026-12-21-the-swap-grades-4-6-book-clu",
       "type": "event",
@@ -47,13 +15,13 @@
       "url": "https://franklinsquarepl.libcal.com/event/17633998",
       "conf": true,
       "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-15"
     },
     {
       "id": "auto-miller-s-ale-house-2-food",
       "type": "food",
       "name": "Miller's Ale House",
-      "deal": "Kids eat free all day Tuesdays with a $10+ purchase, limit 2 kids per table",
+      "deal": "Kids eat free all day with $10 adult purchase, limit 2 kids per table",
       "day": 2,
       "start": "",
       "end": "",
@@ -62,7 +30,7 @@
       "url": "",
       "conf": false,
       "src": "mommypoppins.com",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-15"
     },
     {
       "id": "auto-tap-room-2-food",
@@ -72,44 +40,12 @@
       "day": 2,
       "start": "",
       "end": "",
-      "loc": "Garden City, NY",
-      "note": "Multiple Long Island locations; kids menu includes drink",
+      "loc": "Garden City",
+      "note": "Multiple Long Island locations",
       "url": "",
       "conf": false,
       "src": "iloveny.com",
-      "lastChecked": "2026-12-08"
-    },
-    {
-      "id": "lib-2026-12-08--cancelled-do-re-mi-holiday-",
-      "type": "event",
-      "name": "**CANCELLED** Do Re Mi: Holiday Jingles",
-      "deal": "Free kids program at the library",
-      "day": 2,
-      "date": "2026-12-08",
-      "start": "21:30",
-      "end": "22:30",
-      "loc": "Franklin Square Public Library, 19 Lincoln Rd",
-      "note": "Please note that this program has been cancelled Free to attend; some programs ask you to register.",
-      "url": "https://franklinsquarepl.libcal.com/event/17945934",
-      "conf": true,
-      "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
-    },
-    {
-      "id": "lib-2026-12-08-henna-art-workshop",
-      "type": "event",
-      "name": "Henna Art Workshop",
-      "deal": "Free kids program at the library",
-      "day": 2,
-      "date": "2026-12-08",
-      "start": "23:30",
-      "end": "00:30",
-      "loc": "Franklin Square Public Library, 19 Lincoln Rd",
-      "note": "This workshop will be about exploring how to create henna inspired pieces of art. Free to attend; some programs ask you to register.",
-      "url": "https://franklinsquarepl.libcal.com/event/17607447",
-      "conf": true,
-      "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-15"
     },
     {
       "id": "lib-2026-12-15-general-tech-internet-help",
@@ -125,7 +61,7 @@
       "url": "https://franklinsquarepl.libcal.com/event/17643562",
       "conf": true,
       "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-15"
     },
     {
       "id": "lib-2026-12-15-play-with-me-toddler-time",
@@ -141,7 +77,7 @@
       "url": "https://franklinsquarepl.libcal.com/event/17591098",
       "conf": true,
       "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-15"
     },
     {
       "id": "lib-2026-12-15-surprise-diamond-art",
@@ -157,7 +93,7 @@
       "url": "https://franklinsquarepl.libcal.com/event/17568919",
       "conf": true,
       "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-15"
     },
     {
       "id": "lib-2026-12-22-weird-time-weirding-in-a-win",
@@ -173,7 +109,23 @@
       "url": "https://franklinsquarepl.libcal.com/event/17520052",
       "conf": true,
       "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "id": "lib-2026-12-29-s-t-e-a-m-station",
+      "type": "event",
+      "name": "S.T.E.A.M. Station",
+      "deal": "Free kids program at the library",
+      "day": 2,
+      "date": "2026-12-29",
+      "start": "18:00",
+      "end": "18:45",
+      "loc": "Franklin Square Public Library, 19 Lincoln Rd",
+      "note": "Grades K-3 Free to attend; some programs ask you to register.",
+      "url": "https://franklinsquarepl.libcal.com/event/17591156",
+      "conf": true,
+      "src": "fslibrary.org",
+      "lastChecked": "2026-12-15"
     },
     {
       "id": "lib-2026-12-16-build-a-buddy-story-time",
@@ -189,39 +141,7 @@
       "url": "https://franklinsquarepl.libcal.com/event/17654538",
       "conf": true,
       "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
-    },
-    {
-      "id": "lib-2026-12-10-monthly-movie-the-devil-wear",
-      "type": "event",
-      "name": "Monthly Movie- The Devil Wears Prada 2",
-      "deal": "Free kids program at the library",
-      "day": 4,
-      "date": "2026-12-10",
-      "start": "18:00",
-      "end": "20:15",
-      "loc": "Franklin Square Public Library, 19 Lincoln Rd",
-      "note": "Miranda Priestly (played by Meryl Streep) struggles against Emily Charlton, her former assistant turned rival executive, as they compete for advertisi Free to attend; some programs ask you to register.",
-      "url": "https://franklinsquarepl.libcal.com/event/17562837",
-      "conf": true,
-      "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
-    },
-    {
-      "id": "lib-2026-12-10-kids-yoga",
-      "type": "event",
-      "name": "Kids Yoga",
-      "deal": "Free kids program at the library",
-      "day": 4,
-      "date": "2026-12-10",
-      "start": "21:30",
-      "end": "22:15",
-      "loc": "Franklin Square Public Library, 19 Lincoln Rd",
-      "note": "Grades K-4 Free to attend; some programs ask you to register.",
-      "url": "https://franklinsquarepl.libcal.com/event/17946185",
-      "conf": true,
-      "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-15"
     },
     {
       "id": "lib-2026-12-17-book-birthday-bash",
@@ -237,7 +157,7 @@
       "url": "https://franklinsquarepl.libcal.com/event/17361393",
       "conf": true,
       "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-15"
     },
     {
       "id": "lib-2026-12-17-check-checkmate-it-s-chess-c",
@@ -253,23 +173,23 @@
       "url": "https://franklinsquarepl.libcal.com/event/17634485",
       "conf": true,
       "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-15"
     },
     {
-      "id": "lib-2026-12-11-toddler-yoga",
+      "id": "lib-2026-12-31-noon-year-s-party",
       "type": "event",
-      "name": "Toddler Yoga",
+      "name": "Noon Year's Party",
       "deal": "Free kids program at the library",
-      "day": 5,
-      "date": "2026-12-11",
-      "start": "15:30",
-      "end": "16:00",
+      "day": 4,
+      "date": "2026-12-31",
+      "start": "16:00",
+      "end": "17:00",
       "loc": "Franklin Square Public Library, 19 Lincoln Rd",
-      "note": "Ages 2-5 -- pre-K Free to attend; some programs ask you to register.",
-      "url": "https://franklinsquarepl.libcal.com/event/16883338",
+      "note": "Pre-K to Grade 2 with caregiver(s) Free to attend; some programs ask you to register.",
+      "url": "https://franklinsquarepl.libcal.com/event/17520939",
       "conf": true,
       "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-15"
     },
     {
       "id": "lib-2026-12-18-baby-playdate",
@@ -285,7 +205,7 @@
       "url": "https://franklinsquarepl.libcal.com/event/17591005",
       "conf": true,
       "src": "fslibrary.org",
-      "lastChecked": "2026-12-08"
+      "lastChecked": "2026-12-15"
     }
   ]
 }
